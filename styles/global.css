@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border box; 
+    box-sizing: border-box; 
 }
 :root{
    --brand-color-light: #60A5FA;
@@ -36,6 +36,12 @@ h1, h2, h3 {
     font: inherit;
 }
 
+img{
+    max-width: 100%;
+}
+main{
+    margin-top: 40px;
+}
 .container{
     max-width: 1200px;
     margin-inline: auto;
@@ -45,6 +51,14 @@ h1, h2, h3 {
     display: grid;
 }
 
+.gap-16 {
+    gap: 16px;
+}
+
 .grid-flow-col {
     grid-auto-flow: column;
 }
+.grid-cols-2{
+    grid-template-columns: 1fr 1fr;
+}
+
