@@ -41,6 +41,8 @@ img{
 }
 main{
     margin-top: 40px;
+    gap: 80px;
+
 }
 .container{
     max-width: 1280px;
