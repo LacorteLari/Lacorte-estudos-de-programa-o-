@@ -32,17 +32,20 @@ a:hover {
 }
 
 
-h1, h2, h3 {
+/*h1, h2, h3 {
     font: inherit;
-}
+}*/
 
 img{
     max-width: 100%;
 }
 main{
     margin-top: 40px;
+    display: grid; 
     gap: 80px;
-
+    column-gap: 32px;
+    grid-template-areas: "featured featured" "weekly weekly" "ai aside";
+    grid-template-columns: 2fr 1.5fr;
 }
 .container{
     max-width: 1280px;
