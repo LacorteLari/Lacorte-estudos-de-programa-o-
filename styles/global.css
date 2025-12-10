@@ -46,6 +46,7 @@ main{
     column-gap: 32px;
     grid-template-areas: "featured featured" "weekly weekly" "ai aside";
     grid-template-columns: 2fr 1.5fr;
+    margin-top: 64px;
 }
 .container{
     max-width: 1280px;
